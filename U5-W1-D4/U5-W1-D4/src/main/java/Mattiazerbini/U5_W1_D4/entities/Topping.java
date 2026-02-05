@@ -13,16 +13,19 @@ import java.util.List;
 @Table(name = "topping")
 @Getter
 @Setter
-@ToString(exclude = "pizza")
 @NoArgsConstructor
+@ToString(exclude = "pizze")
 public class Topping {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
+
     private String nome;
     private double prezzo;
 
+    @ManyToMany(mappedBy = "toppings")
+    private List<Pizza> pizze = new ArrayList<>();
 
     public Topping(String nome, double prezzo) {
         this.nome = nome;
