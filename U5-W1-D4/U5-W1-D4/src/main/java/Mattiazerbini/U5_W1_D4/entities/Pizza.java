@@ -32,8 +32,10 @@ public class Pizza {
     )
     private List<Topping> toppings = new ArrayList<>();
 
+
     public Pizza(String nome, double prezzo) {
         this.nome = nome;
         this.prezzo = prezzo;
     }
+
 }

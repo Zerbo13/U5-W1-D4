@@ -16,7 +16,6 @@ public class Drink {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id1;
     private Long id;
     private String nome;
     private double prezzo;
